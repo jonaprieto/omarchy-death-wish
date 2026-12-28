@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "jonaprieto.death-wish",
+  "name": "Death Wish",
+  "version": "1.0.0",
+  "author": "jonaprieto",
+  "description": "Launch Death Wish or browse Game Vibes",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": { "displayName": "Death Wish", "description": "Launch Death Wish or browse Game Vibes", "category": "Tools", "allowMultiple": false, "defaultSection": "right" }
+}
