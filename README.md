@@ -2,7 +2,7 @@
 
 Left-click to launch Death Wish. Right-click to browse Game Vibes. Requires Omarchy Game Vibes with Death Wish available.
 
-<img src="preview.png" alt="The skull icon in the Omarchy bar" width="405">
+<img src="preview.png" alt="The skull icon in the Omarchy bar, and Death Wish open below it" width="800">
 
 ## Install
 
